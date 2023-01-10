@@ -1,4 +1,4 @@
-Wiki o Components Backend Core.
+Wiki do Components Backend Core.
 
 # Roadmap
 # Breaking Changes
