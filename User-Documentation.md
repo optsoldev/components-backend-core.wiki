@@ -1,1 +1,1 @@
-Welcome to the components-backend-core wiki!
+# News
