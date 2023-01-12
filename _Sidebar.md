@@ -8,3 +8,4 @@ News
 FAQs
 
 * [How to add Tenant](https://github.com/optsoldev/components-backend-core/wiki/How-to-Add-Tenant)
+* How to do a Paginated Search.
