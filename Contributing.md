@@ -1,4 +1,4 @@
-Feel free do contribute to our SDK. How we work?
+Feel free do contribute to our SDK. How do we work?
 
 We are following git flow. 
 
@@ -6,7 +6,7 @@ feature: new implementations
 
 release: tags and releases
 
-hotfix: critical bug that can't wait new releases.
+hotfix: critical bug that can't wait for new releases.
 
 in your terminal do
 
