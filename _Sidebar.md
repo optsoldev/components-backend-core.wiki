@@ -10,3 +10,4 @@ FAQs
 * [How to add Tenant](https://github.com/optsoldev/components-backend-core/wiki/How-to-Add-Tenant)
 * How to do a Paginated Search.
 * How to add include in Search.
+* How to add the CORS.
