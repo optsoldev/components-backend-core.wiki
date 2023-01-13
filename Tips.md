@@ -1,0 +1,1 @@
+Tip 1: If you are in need to debug an query in EntityFramework. Add this ``"Microsoft.EntityFrameworkCore.Database.Command": "Information"`` into you LogLevel in appSettings.
